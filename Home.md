@@ -35,7 +35,7 @@ Implemented sensors:
   - ESC with PWM signal or phase sensor
   - ESC Castle Link
   - Specktrum Smart ESC & Battery  
-- GPS serial (NMEA)
+- GPS serial (NMEA, UBLOX)
 - Vario (I2C sensors): BMP180, BMP280, MS5611
 - Analog sensors: voltage, temperature, current, air speed (MPXV7002)  
 - Fuel meter (PWM pulses)
