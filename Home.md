@@ -1,5 +1,5 @@
 Welcome to the msrc wiki!
-# MSRC - Multi Sensor for RC - RP2040 - Smartport, Frsky D, XBUS, SRXL, IBUS, SBUS2, Multiplex Sensor Bus, Jeti Ex Bus, Hitec, CRSF, Sanwa, Hott, SRXL2, JR DMSS
+# MSRC - Multi Sensor for RC - RP2040 - Smartport, Frsky D, XBUS, SRXL, IBUS, SBUS2, Multiplex Sensor Bus, Jeti Ex Bus, Hitec, ELRS/CRSF, Sanwa, Hott, SRXL2, JR DMSS
 
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/donate/?business=9GKNBVGHKXFGW&no_recurring=0&currency_code=USD)
 
@@ -17,7 +17,7 @@ Compatible RX protocols:
 - Multiplex Sensor Bus (MSB)
 - Jeti Ex Bus
 - Hitec
-- CRSF
+- ELRS/CRSF
 - Sanwa
 - Hott
 - JR DMSS
