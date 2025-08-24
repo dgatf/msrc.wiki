@@ -41,6 +41,7 @@ Implemented sensors:
 - Fuel meter (PWM pulses)
 - Fuel tank pressure (I2C sensor): XGZP68XXD
 - 6 switches (gpio high or low)
+- Lipo (4S). ADS7830. I2C sensor  
 
 All sensors are optional. Make the circuit with the desired sensors and enable them in the configuration. It can be configured from the PC with MSRC Link.
 
