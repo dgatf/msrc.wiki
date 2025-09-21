@@ -9,6 +9,7 @@ Compatible RX protocols:
 
 - Frsky Smartport
 - FrSky D
+- FrSky FPort
 - Spektrum XBUS
 - Spektrum SRXL
 - Spektrum SRXL2
@@ -26,7 +27,7 @@ Compatible ESCs: Hobbywing V3/V4/V5/Flyfun, Kontronik Kosmic/Kolibri/JivePro, Ca
 
 Note it is feasible to use Align BLE ESCs with Howbbywing firmare (v4). In this case is complatible with MSRC ESC Hobbywin v4 protocol.        
 
-Compatible MCUs: RP2040. Any model is compatible. Recommended [RP2040 Zero](https://www.mischianti.org/wp-content/uploads/2022/09/Waveshare-rp2040-zero-Raspberry-Pi-Pico-alternative-pinout.jpg), for size and GPIO selection. Uunless you require GPIOs, then it is recommended to use RP2040 as this has pins 17 to 22 with a hole.   
+Compatible MCUs: RP2040. Any model is compatible. Recommended _RP2040 Zero_, for size and GPIO selection. If you require GPIOs, it is recommended to use _RP2040 Pico_ as this has pins 17 to 22 with a hole.   
 
 Implemented sensors:
 
