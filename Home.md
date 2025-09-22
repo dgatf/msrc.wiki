@@ -1,5 +1,5 @@
 Welcome to the msrc wiki!
-# MSRC - Multi Sensor for RC - RP2040 - Smartport, Frsky D, FPort, FBUS, XBUS, SRXL, IBUS, SBUS2, Multiplex Sensor Bus, Jeti Ex Bus, Hitec, ELRS/CRSF, Sanwa, Hott, SRXL2, JR DMSS
+# MSRC - Multi Sensor for RC - RP2040 - Smartport, Frsky D, FPort, FBUS, XBUS, SRXL, IBUS, SBUS2, Multiplex Sensor Bus, Jeti Ex Bus, Hitec, ELRS/CRSF, Sanwa, Hott, SRXL2, JR DMSS, GHST
 
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/donate/?business=9GKNBVGHKXFGW&no_recurring=0&currency_code=USD)
 
@@ -23,6 +23,7 @@ Compatible RX protocols:
 - Sanwa
 - Hott
 - JR DMSS
+- GHST
 
 Compatible ESCs: Hobbywing V3/V4/V5/Flyfun, Kontronik Kosmic/Kolibri/JivePro, Castle Link, APD F/HV/UHV, phase sensor/PWM signal, ESC OMP M4, ESC ZTW.
 
