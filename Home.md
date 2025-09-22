@@ -1,5 +1,5 @@
 Welcome to the msrc wiki!
-# MSRC - Multi Sensor for RC - RP2040 - Smartport, Frsky D, FPort, XBUS, SRXL, IBUS, SBUS2, Multiplex Sensor Bus, Jeti Ex Bus, Hitec, ELRS/CRSF, Sanwa, Hott, SRXL2, JR DMSS
+# MSRC - Multi Sensor for RC - RP2040 - Smartport, Frsky D, FPort, FBUS, XBUS, SRXL, IBUS, SBUS2, Multiplex Sensor Bus, Jeti Ex Bus, Hitec, ELRS/CRSF, Sanwa, Hott, SRXL2, JR DMSS
 
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/donate/?business=9GKNBVGHKXFGW&no_recurring=0&currency_code=USD)
 
@@ -10,6 +10,7 @@ Compatible RX protocols:
 - Frsky Smartport
 - FrSky D
 - FrSky FPort
+- Frsky FBUS
 - Spektrum XBUS
 - Spektrum SRXL
 - Spektrum SRXL2
