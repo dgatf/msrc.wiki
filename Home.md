@@ -34,7 +34,7 @@ Compatible MCUs: RP2040. Any model is compatible. Recommended _RP2040 Zero_, for
 Implemented sensors:
 
 - ESC
-  - ESCs with serial telemetry: Hobbywing V3/V4/V5/FlyFun<sup>(1)</sup>, Kontronik<sup>(2)</sup>, Kiss (APD F, blheli32, Summit X), APD HV/UHV, OMP M4, ZTW
+  - ESCs with serial telemetry: Hobbywing V3/V4/V5/FlyFun<sup>(1)</sup>, Kontronik<sup>(2)</sup>, Kiss (APD F, blheli32, Summit X), APD HV/UHV, OMP M4, ZTW, OpenYGE
   - ESC with PWM signal or phase sensor
   - ESC Castle Link
   - Specktrum Smart ESC & Battery  
