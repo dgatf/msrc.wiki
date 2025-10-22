@@ -25,7 +25,7 @@ Compatible RX protocols:
 - JR DMSS
 - GHST
 
-Compatible ESCs: Hobbywing V3/V4/V5/Flyfun, Kontronik Kosmic/Kolibri/JivePro, Castle Link, APD F/HV/UHV, phase sensor/PWM signal, ESC OMP M4, ESC ZTW.
+Compatible ESCs: Hobbywing V3/V4/V5/Flyfun, Kontronik Kosmic/Kolibri/JivePro, Castle Link, APD F/HV/UHV, phase sensor/PWM signal, ESC OMP M4, ESC ZTW, openYGE.
 
 Note it is feasible to use Align BLE ESCs with Howbbywing firmare (v4). In this case is complatible with MSRC ESC Hobbywin v4 protocol.        
 
