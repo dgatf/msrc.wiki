@@ -39,12 +39,12 @@ Implemented sensors:
   - ESC Castle Link
   - Specktrum Smart ESC & Battery  
 - GPS serial (NMEA, UBLOX)
-- Vario (I2C sensors): BMP180, BMP280, MS5611
+- Vario (I2C sensors): BMP180, BMP280, MS5611, 
 - Analog sensors: voltage, temperature, current, air speed (MPXV7002)  
 - Fuel meter (PWM pulses)
 - Fuel tank pressure (I2C sensor): XGZP68XXD
 - 6 switches (gpio high or low)
-- Lipo (4S). ADS7830. I2C sensor  
+- Lipo (1-3S). INA3221. I2C sensor  
 
 All sensors are optional. Make the circuit with the desired sensors and enable them in the configuration. It can be configured from the PC with MSRC Link.
 
