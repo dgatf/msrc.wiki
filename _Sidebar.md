@@ -1,7 +1,7 @@
 ## MSRC Wiki
 
 ### 🚀 Getting Started
-- [Introduction](Introduction)
+- [Introduction](Home)
 - [Getting Started](Getting-Started)
 
 ### 🔌 Setup
