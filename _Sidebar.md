@@ -23,5 +23,5 @@
 - [Support](Support)
 
 ### 📝 Other
--[Case](Case)
+- [Case](Case)
 - [Changelog](Changelog)
