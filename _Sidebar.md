@@ -2,6 +2,7 @@
 
 ### 🚀 Getting Started
 - [Introduction](Home)
+- [Quick Start](Quick-Start)
 - [Getting Started](Getting-Started)
 
 ### 🔌 Setup
