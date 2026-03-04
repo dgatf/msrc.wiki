@@ -407,10 +407,3 @@ This is not a receiver protocol.
 
 - Enables serial output for debugging
 - Uses GPIO 1 or 5
-
----
-
-## Next Steps
-
-- [Sensors](Sensors)
-- [Troubleshooting](Troubleshooting)

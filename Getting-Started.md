@@ -96,10 +96,3 @@ If something does not work:
 - Ensure sensors are enabled in configuration
 
 👉 See [Troubleshooting](Troubleshooting) for more details.
-
----
-
-## Next Steps
-
-- [Receiver Protocols](Receiver-Protocols)
-- [Sensors](Sensors)

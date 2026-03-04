@@ -103,11 +103,3 @@ RP2040 board pinouts:
 <img src="images/rp2040_pico_pinout.jpg" width="600"><br>
 <i>RP2040 Pico pinout</i>
 </p>
-
----
-
-## Next Steps
-
-- [Getting Started](Getting-Started)
-- [Configuration](Configuration)
-- [Receiver Protocols](Receiver-Protocols)
