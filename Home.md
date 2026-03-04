@@ -97,4 +97,5 @@ Only the required sensors and features need to be enabled.
 
 To start using MSRC, continue with:
 
+- [Quick Start](Quick-Start)
 - [Getting Started](Getting-Started)
