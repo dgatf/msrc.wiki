@@ -130,3 +130,8 @@ For questions, use forums:
 ## Contributing
 
 If you want to add support for a new receiver protocol or sensor, open an issue or request it.
+
+---
+  
+ ← [Advanced Topics](Advanced-Topics)  
+ → [Known Issues](Known-Issues)

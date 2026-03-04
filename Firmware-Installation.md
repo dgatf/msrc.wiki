@@ -16,3 +16,9 @@ Download the latest firmware and configuration tool: [Releases](https://github.c
 2. The board will appear as a USB drive
 3. Copy the file `MSRC-RP2040.uf2` to the device
 4. The board will reboot automatically
+
+--- 
+  
+ ← [Getting Started](Getting-Started)  
+ → [Hardware Setup](Hardware-Setup)  
+ 

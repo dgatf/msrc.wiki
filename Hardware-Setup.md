@@ -103,3 +103,8 @@ RP2040 board pinouts:
 <img src="images/rp2040_pico_pinout.jpg" width="600"><br>
 <i>RP2040 Pico pinout</i>
 </p>
+
+--- 
+
+ ← [Firmware Installation](Firmware-Installation)  
+ → [Configuration](Configuration)

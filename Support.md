@@ -7,3 +7,8 @@
   - https://www.openrcforums.com/forum/viewtopic.php?f=84&t=11911  
 
 If you would like to add support for a new receiver protocol or sensor, feel free to open an issue.
+
+---
+  
+ ← [FAQ](FAQ)  
+ → [Case](Case)

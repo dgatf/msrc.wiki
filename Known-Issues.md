@@ -2,3 +2,8 @@
     * ESC with PWM (PWM in (RPM) or Smart ESC or Castle Link) and Fuel meter
 
 * Hitec protocol currently not working.
+
+---
+  
+ ← [Troubleshooting](Troubleshooting)  
+ → [FAQ](Faq)

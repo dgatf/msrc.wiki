@@ -96,3 +96,8 @@ If something does not work:
 - Ensure sensors are enabled in configuration
 
 👉 See [Troubleshooting](Troubleshooting) for more details.
+
+---
+  
+ ← [Quick Start](Quick-Start)  
+ → [Firmware Installation](Firmware-Installation)

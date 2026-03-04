@@ -90,3 +90,7 @@ All sensors are optional and can be enabled as needed.
 MSRC is configured using the **MSRC Link** application.
 
 Only the required sensors and features need to be enabled.
+
+---
+
+→ [Quick Start](Quick-Start)

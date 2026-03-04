@@ -469,3 +469,8 @@ Telemetry:
 
 - Attitude + acceleration: SmartPort, FPort, FBUS, Jeti EX, XBUS, SRXL, SRXL2, IBUS
 - Attitude only: ELRS/CRSF
+
+---
+  
+ ← [Receiver Protocols](Receiver-Protocols)  
+ → [Advanced Topics](Advanced-Topics)

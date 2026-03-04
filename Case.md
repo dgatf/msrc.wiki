@@ -21,3 +21,8 @@ Use 3 M2x6mm (or 1-64) bolts. Alternatively you can glue both parts of the case 
 <p align="center"><img src="images/rp2040_zero_case_2.jpg" width="600"><br>
 
 <p align="center"><img src="images/rp2040_zero_case_3.jpg" width="600"><br>
+
+---
+  
+ ← [Support](Support)  
+ → [Changelog](Changelog)

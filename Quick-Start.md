@@ -67,3 +67,8 @@ If no sensors appear:
 - Check protocol selection
 - Try rediscovering sensors
 - See **Troubleshooting** section
+
+---
+
+ ← [Introduction](Home)  
+ → [Getting Started](Getting-Started)  

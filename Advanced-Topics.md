@@ -230,3 +230,8 @@ High CPU load may result in:
 
 - Delayed telemetry
 - Missed packets
+
+---
+  
+ ← [Sensors](Sensors)  
+ → [Troubleshooting](Troubleshooting)

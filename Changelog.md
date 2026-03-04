@@ -215,3 +215,7 @@
 - Ntc2 sensor changed from Tmp1 to Tmp2
 - Averaging governor added
 - Refresh rate and averaging added to lua config script
+
+--=-
+
+ ← [Case](Case)

@@ -187,3 +187,7 @@ Avoid using **EdgeTX 2.11.x**, as telemetry push is not working.
 
 Use **2.10.6 or earlier**.
 
+---
+  
+ ← [Hardware Setup](Hardware-Setup)  
+ → [Receiver Protocols](Receiver-Protocols)
