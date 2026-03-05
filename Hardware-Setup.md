@@ -1,5 +1,3 @@
-# Hardware Setup
-
 This section describes how to connect the RP2040 board to your receiver and sensors.
 
 ---

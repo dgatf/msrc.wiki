@@ -1,5 +1,3 @@
-## Support
-
 - Report issues: https://github.com/dgatf/msrc/issues  
 - Discussion forums:
   - https://www.rcgroups.com/forums/showthread.php?4088405-DIY-MSRC-Multi-sensor-telemetry-for-several-Rx-protocols#post48830585  

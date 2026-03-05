@@ -1,5 +1,3 @@
-# Getting Started
-
 This guide explains how to get MSRC up and running quickly.
 
 The goal is to have basic telemetry working with minimal configuration.

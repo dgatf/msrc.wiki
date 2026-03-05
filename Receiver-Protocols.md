@@ -1,5 +1,3 @@
-# Receiver Protocols
-
 MSRC supports multiple receiver telemetry protocols.
 
 Each protocol has specific requirements for wiring, configuration, and supported telemetry data.

@@ -24,5 +24,5 @@
 - [Support](Support)
 
 ### 📝 Other
-- [Case](Case)
+- [3D-Printed Case RP2040 Zero](3D-Printed-Case-RP2040-Zero)
 - [Changelog](Changelog)

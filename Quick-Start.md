@@ -1,5 +1,3 @@
-# Quick Start
-
 Follow these steps to get MSRC running in a few minutes.
 
 ---

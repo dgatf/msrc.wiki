@@ -1,5 +1,3 @@
-# Troubleshooting
-
 This section helps to identify and solve common issues.
 
 ---

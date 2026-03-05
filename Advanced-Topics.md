@@ -1,5 +1,3 @@
-# Advanced Topics
-
 This section covers advanced concepts and internal behavior of MSRC.  
 It is intended for users who want a deeper understanding of telemetry, sensors, and system performance.
 

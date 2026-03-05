@@ -1,5 +1,3 @@
-# Configuration
-
 MSRC can be configured using the **MSRC Link** application or, for SmartPort, directly from the transmitter using Lua scripts.
 
 ---

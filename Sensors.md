@@ -1,6 +1,4 @@
 
-# Sensors
-
 MSRC supports multiple sensor types. All sensors are optional: build only what you need, enable them in the configuration, and MSRC will transmit telemetry using the selected receiver protocol.
 
 Configuration is performed using **MSRC Link**.
