@@ -4,7 +4,7 @@ Each protocol has specific requirements for wiring, configuration, and supported
 
 ---
 
-## 1. Supported Protocols
+## Supported Protocols
 
 | Protocol | Interface | Speed |
 |----------|----------|------|
@@ -30,7 +30,7 @@ Each protocol has specific requirements for wiring, configuration, and supported
 
 ---
 
-## 2. General Notes
+## General Notes
 
 - Ensure the correct protocol is selected in configuration  
 - Verify wiring matches the selected protocol  
@@ -38,11 +38,7 @@ Each protocol has specific requirements for wiring, configuration, and supported
 
 ---
 
-## 3. Protocols
-
----
-
-### FrSky SmartPort
+## FrSky SmartPort
 
 - Inverted serial (57600 bps)
 - Connect MSRC to the SmartPort pin
@@ -61,9 +57,9 @@ All available sensors will be detected automatically.
 
 ---
 
-#### Available Sensors
+### Available Sensors
 
-##### ESC
+#### ESC
 
 - RPM: `Erpm (0x0b60)`
 - Voltage: `EscV (0x0b50)`
@@ -76,7 +72,7 @@ All available sensors will be detected automatically.
 - BEC voltage: `BecV (0x0e50)`
 - BEC current: `BecC (0x0e50)`
 
-##### GPS
+#### GPS
 
 - Position: `GPS (0x0800)`
 - Altitude: `GAlt (0x0820)`
@@ -88,20 +84,20 @@ All available sensors will be detected automatically.
 - Vario: `0x0111 (calculated)`
 - Distance to home: `0x5104 (*)`
 
-##### Analog
+#### Analog
 
 - Voltage: `A3 (0x0900)`
 - Temperature: `Tmp1 (0x0400)`
 - Current: `Curr (0x020F)`
 - Airspeed: `ASpd (0x0A00)`
 
-##### Vario
+#### Vario
 
 - Altitude: `Alt (0x0820)`
 - Temperature: `T1 (0x0401 / 0x0402)`
 - Vertical speed: `0x0110 (calculated)`
 
-##### Gyro
+#### Gyro
 
 - Pitch: `0x5106 (*)`
 - Roll: `0x5107 (*)`
@@ -115,11 +111,11 @@ All available sensors will be detected automatically.
 
 ---
 
-#### Sensor Adjustment
+### Sensor Adjustment
 
 Some sensors may require calibration in OpenTX / EdgeTX.
 
-##### RPM (Erpm)
+#### RPM (Erpm)
 
 If not adjusted in MSRC:
 
@@ -128,7 +124,7 @@ If not adjusted in MSRC:
 
 ---
 
-##### Voltage (A3, A4)
+#### Voltage (A3, A4)
 
 It is recommended to calibrate in MSRC using *Voltage multiplier*.
 
@@ -139,7 +135,7 @@ Alternatively:
 
 ---
 
-##### Current (Curr)
+#### Current (Curr)
 
 It is recommended to calibrate in MSRC using *Current multiplier*.
 
@@ -148,14 +144,14 @@ For hall effect sensors:
 
 ---
 
-### FrSky D
+## FrSky D
 
 - Inverted serial (9600 bps)
 - Connect MSRC to the telemetry port
 
 ---
 
-### FrSky FPort
+## FrSky FPort
 
 - Serial (115200 bps)
 - Receiver must support FPort (may require firmware update)
@@ -163,7 +159,7 @@ For hall effect sensors:
 
 ---
 
-### FrSky FBUS
+## FrSky FBUS
 
 - Serial (460800 bps)
 - Receiver must support FBUS (may require firmware update)
@@ -171,7 +167,7 @@ For hall effect sensors:
 
 ---
 
-### Spektrum XBUS
+## Spektrum XBUS
 
 - I2C interface
 - Auto-discovery of sensors may be used
@@ -181,7 +177,7 @@ For hall effect sensors:
 <i>XBUS port</i>
 </p>
 
-#### Pull-up Resistors
+### Pull-up Resistors
 
 - Older receivers (e.g. TM1000, TM1100): **pull-ups required**
 - Newer receivers (XBUS + SRXL2): **pull-ups not required**
@@ -190,7 +186,7 @@ If telemetry does not work, try both configurations.
 
 ---
 
-#### Boot Timing and Clock Stretch
+### Boot Timing and Clock Stretch
 
 Some receivers boot faster than MSRC.
 
@@ -215,7 +211,7 @@ If using transistor:
 
 ---
 
-### Spektrum SRXL
+## Spektrum SRXL
 
 - Serial (115200 bps)
 - Bidirectional telemetry (Spektrum version)
@@ -229,7 +225,7 @@ If using transistor:
 
 ---
 
-### Spektrum SRXL2
+## Spektrum SRXL2
 
 - Serial (115200 bps)
 
@@ -248,20 +244,20 @@ https://github.com/SpektrumRC/SRXL2/blob/master/Docs/SRXL2%20Specification.pdf
 
 ---
 
-### FlySky IBUS
+## FlySky IBUS
 
 - Serial (115200 bps)
 - Connect to the sensor port
 
 ---
 
-### Futaba SBUS2
+## Futaba SBUS2
 
 - Inverted serial (100000 bps)
 - Connect to the SBUS2 port
 - Use **FASSTest 18CH** or **T-FHSS**
 
-#### Sensor Slot Mapping
+### Sensor Slot Mapping
 
 | Slot | Sensor |
 |------|--------|
@@ -280,7 +276,7 @@ https://github.com/SpektrumRC/SRXL2/blob/master/Docs/SRXL2%20Specification.pdf
 
 ---
 
-### Multiplex Sensor Bus
+## Multiplex Sensor Bus
 
 - Serial (38400 bps)
 - Connect to the sensor port
@@ -292,7 +288,7 @@ https://github.com/SpektrumRC/SRXL2/blob/master/Docs/SRXL2%20Specification.pdf
 
 ---
 
-### Jeti EX Bus
+## Jeti EX Bus
 
 - Serial (125000 / 250000 bps)
 - Configure receiver pin (E1 or E2) as EX Bus
@@ -309,13 +305,13 @@ For more sensors:
 
 ---
 
-### Jeti EX Sensor
+## Jeti EX Sensor
 
 - Configure receiver pin for EX Sensor
 
 ---
 
-### Hitec
+## Hitec
 
 - I2C interface
 - Requires **6k pull-up resistors**
@@ -336,7 +332,7 @@ If using regulated 5V:
 
 ---
 
-### ELRS / CRSF
+## ELRS / CRSF
 
 - Serial (416666 bps)
 
@@ -362,7 +358,7 @@ Requirements:
 
 ---
 
-### Sanwa
+## Sanwa
 
 Available telemetry:
 
@@ -373,7 +369,7 @@ Available telemetry:
 
 ---
 
-### HoTT
+## HoTT
 
 - Serial (19200 bps)
 - Connect to telemetry port (marked "T")
@@ -385,21 +381,21 @@ Some receivers use:
 
 ---
 
-### JR DMSS
+## JR DMSS
 
 - Serial (250000 bps, 2 stop bits)
 - Connect to XBUS port
 
 ---
 
-### GHST
+## GHST
 
 - Serial
 - Connect to receiver serial pin
 
 ---
 
-### Serial Monitor
+## Serial Monitor
 
 This is not a receiver protocol.
 
