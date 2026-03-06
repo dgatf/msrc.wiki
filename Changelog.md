@@ -1,14 +1,24 @@
 [Development](https://github.com/dgatf/msrc)
 
-- Add support for lipo monitor with INA3221 (1-6S)
-- Fix Hott packet to allow SD log for GPS, GAM and ESC
-- Fix Hitec. Add I2C bus reset 
-- Fix CRSF voltages sensor
-- Fix gps sensor
-- Add gps flags (home, fix) in supported protocols
+
+[v1.8](https://github.com/dgatf/msrc/releases/tag/v1.8)
+
+This release marks MSRC as feature complete.
+
+The project will remain maintained for bug fixes and compatibility
+patches, but no major new protocols or sensors are planned.
+
+Changes in this release:
+
+- Add support for LiPo monitor with INA3221 (1–6S)
+- Fix HoTT packet to allow SD logging for GPS, GAM and ESC
+- Fix Hitec I2C bus reset
+- Fix CRSF voltage sensor
+- Fix GPS sensor
+- Add GPS flags (home, fix) in supported protocols
 - Refactor Spektrum protocols
 - Fix distance calculation
-- Fix Fport and Fbus
+- Fix FPort and FBUS
 
 [v1.7](https://github.com/dgatf/msrc/releases/tag/v1.7)
 
