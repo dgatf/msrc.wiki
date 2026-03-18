@@ -1,6 +1,7 @@
 [Development](https://github.com/dgatf/msrc)
 
 - Adjust Futaba SBUS slot 0 delay to 2300 us
+- Remove GPS MSL altitude offset
 
 [v1.8](https://github.com/dgatf/msrc/releases/tag/v1.8)
 
