@@ -79,7 +79,7 @@ All available sensors will be detected automatically.
 - Speed: `GSpd (0x0820)`
 - Heading: `Hdg (0x0840)`
 - Date/Time: `Date (0x0850)`
-- Satellites: `0x5103 (*)`
+- Satellites: `0x0860`
 - PDOP: `0x5105 (*)`
 - Vario: `0x0111 (calculated)`
 - Distance to home: `0x5104 (*)`
