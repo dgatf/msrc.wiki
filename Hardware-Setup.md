@@ -31,7 +31,7 @@ The table below shows the default GPIO assignments.
 | Castle receiver signal                   | 4 |
 | Castle ESC signal                        | 5 (2) |
 | GPS TX                                   | 6 |
-| GPS RX (3)(4)                            | 14 |
+| GPS RX                                   | 14 |
 | XBUS NPN clock stretch (3)               | 7 |
 | Sensor SDA                               | 8 (2) |
 | Sensor SCL                               | 9 (2) |
@@ -55,10 +55,6 @@ This is optional, as the RP2040 includes internal protection resistors.
 
 (2) **Pull-up resistors** are required.  
 See protocol-specific documentation for details (e.g. XBUS, Hitec).
-
-(3) Optional connection.
-
-(4) GPS RX is only required for **UBLOX-compatible modules**.
 
 ---
 
