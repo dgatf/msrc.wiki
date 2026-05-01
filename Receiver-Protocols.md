@@ -267,7 +267,7 @@ https://github.com/SpektrumRC/SRXL2/blob/master/Docs/SRXL2%20Specification.pdf
 | 3–4 | Vario (F1672) |
 | 6–7 | Voltage (SBS-01V) |
 | 8–15 | GPS (F1675) (SBS-01TAS) |
-| 16 | Airspeed |
+| 16 | Airspeed (SBS-01TAS) |
 | 24–26 | Current 1 (SBS-01C) |
 | 27–29 (*) | Current 2 (SBS-01C) |
 | 30 | Temperature 2 (SBS-01T/TE) |
