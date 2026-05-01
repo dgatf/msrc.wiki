@@ -82,7 +82,7 @@ All available sensors will be detected automatically.
 - Satellites: `0x0860`
 - PDOP: `0x5105 (*)`
 - Vario: `0x0111 (calculated)`
-- Distance to home: `0x5104 (*)`
+- Distance to home: `0x0420`
 
 #### Analog
 
@@ -262,17 +262,17 @@ https://github.com/SpektrumRC/SRXL2/blob/master/Docs/SRXL2%20Specification.pdf
 | Slot | Sensor |
 |------|--------|
 | 0 | RX voltage (reserved) |
-| 1 | Temperature 1 |
-| 2 | RPM |
-| 3–4 | Vario |
-| 6–7 | Voltage |
-| 8–15 | GPS |
+| 1 | Temperature 1 (SBS-01T/TE) |
+| 2 | RPM (SBS-01RB/RM/RO) |
+| 3–4 | Vario (F1672) |
+| 6–7 | Voltage (SBS-01V) |
+| 8–15 | GPS (F1675) (SBS-01TAS) |
 | 16 | Airspeed |
-| 24–26 | Current 1 |
-| 27–29 | Current 2 |
-| 30 | Temperature 2 |
+| 24–26 | Current 1 (SBS-01C) |
+| 27–29 (*) | Current 2 (SBS-01C) |
+| 30 | Temperature 2 (SBS-01T/TE) |
 
-> Do not use default GPS slots.
+ (*) Non default GPS slots.
 
 ---
 
