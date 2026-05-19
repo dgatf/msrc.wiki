@@ -290,24 +290,38 @@ https://github.com/SpektrumRC/SRXL2/blob/master/Docs/SRXL2%20Specification.pdf
 
 ## Jeti EX Bus
 
-- Serial (125000 / 250000 bps)
-- Configure receiver pin (E1 or E2) as EX Bus
+Jeti EX Bus uses a serial connection at **125000 / 250000 bps**.
 
-Limitations:
+Configure the receiver pin, for example **E1** or **E2**, as **EX Bus**.
 
-- Maximum 15 telemetry values
+### Limitations
 
-For more sensors:
+Jeti EX Bus supports a maximum of **15 telemetry values** from one MSRC device.
 
-- Use a second MSRC device  
-- Use EX Sensor on another port  
-- Use a telemetry expander  
+When using more than one MSRC device in the same Jeti setup, configure a different **Jeti device ID** in MSRC Link for each device. This prevents the transmitter from detecting both MSRC boards as the same telemetry device.
+
+Example:
+
+- First MSRC: Jeti device ID `0`
+- Second MSRC: Jeti device ID `1`
+
+After changing the Jeti device ID, reset the RP2040 and re-detect the telemetry sensors in the transmitter if necessary.
 
 ---
 
 ## Jeti EX Sensor
 
-- Configure receiver pin for EX Sensor
+Configure the receiver pin as **EX Sensor**.
+
+Jeti EX Sensor can be useful when you want to use a receiver telemetry port that is not configured as EX Bus, or when you want to connect MSRC through a Jeti-compatible telemetry expander.
+
+If you need more telemetry values or more devices, you can:
+
+- Use a second MSRC device.
+- Use **Jeti EX Sensor** on another receiver port.
+- Use a Jeti-compatible telemetry expander.
+
+When using multiple MSRC devices, configure a different **Jeti device ID** for each one in MSRC Link.
 
 ---
 
