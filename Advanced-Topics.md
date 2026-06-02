@@ -230,6 +230,36 @@ High CPU load may result in:
 - Missed packets
 
 ---
-  
+
+## Building from Source
+
+MSRC can be built from source using command-line tools.
+
+### Download the Source Code
+
+Clone the GitHub repository:
+
+```bash
+git clone https://github.com/dgatf/msrc.git
+cd msrc
+```
+
+### Build from Command Line
+
+Build the firmware from the project directory:
+
+```bash
+cmake -S . -B build
+cmake --build build
+```
+
+The generated firmware files will be created inside the `build` directory.
+
+### VS Code
+
+MSRC can also be built using VS Code, provided that the RP2040 build environment is already configured.
+
+Open the repository folder in VS Code and run the configured build task.  
+
  ← [Sensors](Sensors)  
  → [Troubleshooting](Troubleshooting)
