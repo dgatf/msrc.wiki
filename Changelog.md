@@ -22,13 +22,6 @@
 
 [v1.8](https://github.com/dgatf/msrc/releases/tag/v1.8)
 
-This release marks MSRC as feature complete.
-
-The project will remain maintained for bug fixes and compatibility
-patches, but no major new protocols or sensors are planned.
-
-Changes in this release:
-
 - Add support for LiPo monitor with INA3221 (1–6S)
 - Fix HoTT packet to allow SD logging for GPS, GAM and ESC
 - Fix Hitec I2C bus reset
