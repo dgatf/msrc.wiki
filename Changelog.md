@@ -1,5 +1,9 @@
 [Development](https://github.com/dgatf/msrc)
 
+- Fix Castle ESC consumed capacity calculation
+
+[v1.9](https://github.com/dgatf/msrc/releases/tag/v1.9)
+
 - Add configurable Jeti device ID
 - Add NTC temperature offset calibration
 - Add selectable SRXL2 sensor ID
