@@ -1,6 +1,9 @@
 [Development](https://github.com/dgatf/msrc)
 
-- Fix Castle ESC consumed capacity calculation
+[v1.9.1](https://github.com/dgatf/msrc/releases/tag/v1.9.1)
+
+- Fix Castle Link telemetry
+- Improve INA3221 / SmartPort LiPo cell telemetry compatibility
 
 [v1.9](https://github.com/dgatf/msrc/releases/tag/v1.9)
 
