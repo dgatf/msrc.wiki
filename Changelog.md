@@ -1,5 +1,7 @@
 [Development](https://github.com/dgatf/msrc)
 
+- Add GPS dynModel support
+
 [v1.9.1](https://github.com/dgatf/msrc/releases/tag/v1.9.1)
 
 - Fix Castle Link telemetry
