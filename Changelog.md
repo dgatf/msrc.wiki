@@ -2,6 +2,7 @@
 
 - Add GPS dynModel support
 - Update lua with dynModel and NTC offset
+- Refactor FrSky protocols
 
 [v1.9.1](https://github.com/dgatf/msrc/releases/tag/v1.9.1)
 
