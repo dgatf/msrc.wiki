@@ -422,15 +422,16 @@ Ethos:
 
 ## LiPo (INA3221)
 
-Supports up to 6S.
+Supports up to 6S and current measurement.
 
-- Each INA3221 measures 3S
+- Each INA3221 measures up to 3 cells
 - Up to 2 modules supported
+- Current is measured on the last channel
 
 Addresses:
 
-- 0x40 → cells 1–3
-- 0x41 → cells 4–6
+- `0x40` → cells 1–3
+- `0x41` → cells 4–6
 
 ---
 
