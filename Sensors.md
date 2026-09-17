@@ -237,28 +237,11 @@ Serial telemetry with:
 
 Supported protocols: **NMEA** and **UBLOX**
 
-If supported, use UBLOX to allow automatic configuration of baud rate and update rate.
-
-For ELRS, UBLOX is recommended to get full telemetry support.
+GPS rate, baudrate and dynamic model are configured at boot and saved.
 
 ---
 
 ### UBLOX
-
-GPS rate and baud rate are configured at boot.
-
-Connect GPS RX to **GPIO 14**.
-
-Supported baud rates:
-
-- 115200
-- 57600
-- 38400
-- 9600
-
-Configuration changes are persistent after the first reboot. GPIO 14 can then be disconnected.
-
-If no data is received, try a lower baud rate (9600 or 38400).
 
 Available telemetry:
 
@@ -283,13 +266,11 @@ Available telemetry:
 
 Some values may not be available depending on the receiver protocol.
 
+For ELRS, UBLOX is recommended to get full telemetry support.
+
 ---
 
 ### NMEA
-
-Baud rate must match the GPS baud rate.
-
-GPIO 14 is not required.
 
 Available telemetry:
 
