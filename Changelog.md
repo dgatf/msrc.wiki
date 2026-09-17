@@ -1,8 +1,12 @@
 [Development](https://github.com/dgatf/msrc)
 
-- Add GPS dynModel support
-- Update lua with dynModel and NTC offset
-- Refactor FrSky protocols
+- Improved HoTT alarms: warning timeouts, configuration persistence and menu scrolling.
+- Improved vario/VSpeed resolution and HoTT/XBUS timing.
+- Added INA3221 current measurement support.
+Added GPS dynamic model configuration.
+- Fixed Castle Link telemetry at 100 Hz.
+Optimized PIO UART TX.
+- Updated FrSky/Lua support.
 
 [v1.9.1](https://github.com/dgatf/msrc/releases/tag/v1.9.1)
 
