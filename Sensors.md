@@ -433,7 +433,7 @@ Addresses:
 - `0x40` → cells 1–3
 - `0x41` → cells 4–6
 
-### Example cell voltage only:
+### Example: cell voltage only:
 
 3S LiPo connection for cell voltage measurement only. B1, B2 and B3 are connected to the battery balance leads. Battery negative is connected to INA3221 GND. No current measurement is performed in this configuration.
 
@@ -442,9 +442,9 @@ Addresses:
 <i></i>
 </p>
 
-### Example cell voltage & battery current:
+### Example: cell voltage & battery current:
 
-3S LiPo connection with current measurement. B1 and B2 are connected to the balance leads. CH3 is inserted in series in the main battery positive lead, so its shunt measures the total current. Battery negative is connected to INA3221 GND and directly to the load negative.
+3S LiPo connection with current measurement. B1 and B2 are connected to the balance leads. CH3 is inserted in series with the main battery positive lead, so its shunt measures the total current. Battery negative is connected to INA3221 GND and directly to the load negative.
 
 <p align="center">
 <img src="images/ina3221_curr.png" width="300"><br>
