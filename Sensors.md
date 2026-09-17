@@ -426,12 +426,21 @@ Supports up to 6S and current measurement.
 
 - Each INA3221 measures up to 3 cells
 - Up to 2 modules supported
-- Current is measured on the last channel
+- Current is measured on the last active channel of the last INA3221 module
 
 Addresses:
 
 - `0x40` → cells 1–3
 - `0x41` → cells 4–6
+
+### Example:
+
+3S LiPo connection with current measurement. B1 and B2 are connected to the balance leads. CH3 is inserted in series in the main battery positive lead, so its shunt measures the total current. Battery negative is connected to INA3221 GND and directly to the load negative.
+
+<p align="center">
+<img src="images/ina3221.png" width="300"><br>
+<i></i>
+</p>
 
 ---
 
