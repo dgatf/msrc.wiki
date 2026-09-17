@@ -387,6 +387,7 @@ Available telemetry:
 
 - Serial (19200 bps)
 - Connect to telemetry port (marked "T")
+- Supports configurable HoTT telemetry alarms and warning timeout
 
 Some receivers use:
 
