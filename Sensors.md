@@ -451,6 +451,8 @@ Addresses:
 <i></i>
 </p>
 
+Note: The connections between the INA3221 module and the RP2040 are not shown in these diagrams. Connect GND, VCC, SDA and SCL between the INA3221 module and the RP2040 as usual.
+
 ---
 
 ## Gyro (MPU6050)
