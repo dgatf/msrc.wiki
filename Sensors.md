@@ -451,7 +451,9 @@ Addresses:
 <i></i>
 </p>
 
-Note: The connections between the INA3221 module and the RP2040 are not shown in these diagrams. Connect GND, VCC, SDA and SCL between the INA3221 module and the RP2040 as usual.
+The connections between the INA3221 module and the RP2040 are not shown in these diagrams. Connect GND, VCC, SDA and SCL between the INA3221 module and the RP2040 as usual.
+
+The red wires connected to CH3 are part of the main battery current path and must be sized for the expected load current. The battery negative connection to INA3221 GND is only a voltage reference and does not carry the load current, so a normal signal wire can be used.
 
 ---
 
