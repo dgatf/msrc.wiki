@@ -60,18 +60,26 @@ See protocol-specific documentation for details (e.g. XBUS, Hitec).
 
 ## Power Supply
 
-The RP2040 must be powered with **3.3V to 5V**.
+The RP2040 must be powered with 3.3V to 5V.
 
 ⚠️ Do not exceed 5V.
 
-Power can be supplied from:
+Power can normally be supplied from:
 
 - Receiver telemetry port
 - BEC (Battery Eliminator Circuit)
 
-Some receivers provide a regulated 5V output on the telemetry port even if the main BEC voltage is higher. Always verify the voltage before connecting.
+Some receivers provide a regulated 5V output on the telemetry port even when the main receiver/servo supply voltage is higher. Always verify the voltage before connecting the RP2040.
 
-If your system operates above 5V, a **voltage regulator** is required.
+High-voltage RC systems may operate at 7.4V, 8.4V or higher. If the available supply voltage exceeds 5V, a 5V voltage regulator is required between the receiver/BEC supply and the RP2040.
+
+For typical 2S/HV receiver systems, a small linear regulator such as a 78L05 is sufficient.
+
+Example:
+
+2S LiPo / HV BEC → 78L05 → RP2040 5V
+
+⚠️ Never connect a 2S LiPo or any supply above 5V directly to the RP2040 5V pin.
 
 ---
 
