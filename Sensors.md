@@ -435,7 +435,7 @@ Addresses:
 
 ### Example: cell voltage only:
 
-3S LiPo connection for cell voltage measurement only. B1, B2 and B3 are connected to the battery balance leads. Battery negative is connected to INA3221 GND. No current measurement is performed in this configuration.
+3S LiPo connection for cell voltage measurement only. B1, B2 and B3 are connected to the battery balance leads. The balance negative (B-) is connected to INA3221 GND. No current measurement is performed in this configuration.
 
 <p align="center">
 <img src="images/ina3221_volt.png" width="300"><br>
@@ -444,16 +444,21 @@ Addresses:
 
 ### Example: cell voltage & battery current:
 
-3S LiPo connection with current measurement. B1 and B2 are connected to the balance leads. CH3 is inserted in series with the main battery positive lead, so its shunt measures the total current. Battery negative is connected to INA3221 GND and directly to the load negative.
+3S LiPo connection with current measurement. B1 and B2 are connected to the balance leads. CH3 is inserted in series with the main battery positive lead, so its shunt measures the total current. The balance negative (B-) is connected to INA3221 GND. The main battery negative power lead remains connected directly from the battery to the load.
 
 <p align="center">
 <img src="images/ina3221_curr.png" width="300"><br>
 <i></i>
 </p>
 
-The connections between the INA3221 module and the RP2040 are not shown in these diagrams. Connect GND, VCC, SDA and SCL between the INA3221 module and the RP2040 as usual.
+Notes:
 
-The red wires connected to CH3 are part of the main battery current path and must be sized for the expected load current. The battery negative connection to INA3221 GND is only a voltage reference and does not carry the load current, so a normal signal wire can be used.
+- The connections between the INA3221 module and the RP2040 are not shown in these diagrams. Connect GND, VCC, SDA and SCL between the INA3221 module and the RP2040 as usual.
+
+- B-, B1, B2 and B3 refer to the battery balance leads.
+BAT+ and LOAD+ refer to the main positive power cable: BAT+ is the battery side and LOAD+ is the load/ESC side after the shunt.
+
+- The main battery negative power lead must not be routed through the INA3221 GND terminals. Only the balance/sense negative connection is required at INA3221 GND.
 
 ---
 
