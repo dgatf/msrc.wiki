@@ -465,7 +465,7 @@ The configured shunt resistance in MSRC Link must match the resistor actually in
 3S LiPo connection with current measurement. B1 and B2 are connected to the balance leads. CH3 is inserted in series with the main battery positive lead, so its shunt measures the total current. The balance negative (B-) is connected to INA3221 GND. The main battery negative power lead remains connected directly from the battery to the load.
 
 <p align="center">
-<img src="images/ina3221_curr.png" width="300"><br>
+<img src="images/ina3221_curr.png" width="500"><br>
 <i></i>
 </p>
 
