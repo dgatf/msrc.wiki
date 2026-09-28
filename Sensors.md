@@ -444,6 +444,24 @@ Addresses:
 
 ### Example: cell voltage & battery current:
 
+⚠️ Current measurement — shunt resistor
+The standard INA3221 modules usually use R100 (100 mΩ) shunt resistors, which gives a maximum measurable current of approximately 1.64 A per channel.
+
+For higher current measurement, the shunt resistor on the channel used for current measurement must be replaced with a lower value.
+
+| Marking | Shunt resistance | Approx. max current |
+|---|---:|---:|
+| R100 | 100 mΩ | 1.64 A |
+| R050 | 50 mΩ | 3.28 A |
+| R020 | 20 mΩ | 8.19 A |
+| R010 | 10 mΩ | 16.38 A |
+| R005 | 5 mΩ | 32.77 A |
+| R002 | 2 mΩ | 81.92 A |
+| R001 | 1 mΩ | 163.84 A |
+
+Important: The values above indicate the INA3221 measurement range only. The shunt resistor, PCB traces, solder joints and connectors must also be rated for the expected current and power dissipation.
+The configured shunt resistance in MSRC Link must match the resistor actually installed on the INA3221 channel used for current measurement.
+
 3S LiPo connection with current measurement. B1 and B2 are connected to the balance leads. CH3 is inserted in series with the main battery positive lead, so its shunt measures the total current. The balance negative (B-) is connected to INA3221 GND. The main battery negative power lead remains connected directly from the battery to the load.
 
 <p align="center">
