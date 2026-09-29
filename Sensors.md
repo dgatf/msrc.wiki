@@ -435,7 +435,7 @@ Addresses:
 
 ### Example: cell voltage only:
 
-3S LiPo connection for cell voltage measurement only. B1, B2 and B3 are connected to the battery balance leads. The balance negative (B-) is connected to INA3221 GND. No current measurement is performed in this configuration.
+3S LiPo connection for cell voltage measurement only. Battery balance leads B1, B2 and B3 are connected to Vin- of each channel . The balance negative (B-) is connected to INA3221 GND. No current measurement is performed in this configuration.
 
 <p align="center">
 <img src="images/ina3221_volt.png" width="300"><br>
@@ -462,7 +462,7 @@ For higher current measurement, the shunt resistor on the channel used for curre
 Important: The values above indicate the INA3221 measurement range only. The shunt resistor, PCB traces, solder joints and connectors must also be rated for the expected current and power dissipation.
 The configured shunt resistance in MSRC Link must match the resistor actually installed on the INA3221 channel used for current measurement.
 
-3S LiPo connection with current measurement. B1 and B2 are connected to the balance leads. CH3 is inserted in series with the main battery positive lead, so its shunt measures the total current. The balance negative (B-) is connected to INA3221 GND. The main battery negative power lead remains connected directly from the battery to the load.
+3S LiPo connection with current measurement. Battery balance leads B1 and B2 are connected to Vin- of channels 1 and 2. Battery positive lead is connected to CH3 Vin- and load to Vin+, so its shunt measures the total current. The balance negative (B-) is connected to INA3221 GND. The main battery negative power lead remains connected directly from the battery to the load.
 
 <p align="center">
 <img src="images/ina3221_curr.png" width="500"><br>
