@@ -139,11 +139,11 @@ Telemetry types:
   - Select PWM protocol
   - Connect to PWM input
 
-- **PWM telemetry (serial)**
+- **Serial telemetry**
   - Requires beta firmware  
   - Provides RPM, voltage, current, temperature  
-  - Select `PROTOCOL_APD_F`
-  - Connect ESC pin T to RX pin
+  - Select KISS protocol
+  - Connect ESC telemetry TX / pin T to MSRC RX pin
 
 ---
 
