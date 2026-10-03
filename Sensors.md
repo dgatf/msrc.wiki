@@ -129,7 +129,7 @@ Not supported:
 
 ---
 
-### KISS telemetry (APD F, BLHeli32, Summit X)
+### KISS-compatible ESCs (APD F, BLHeli32, Summit X, AM32)
 
 APD F telemetry port: pin **T**
 
