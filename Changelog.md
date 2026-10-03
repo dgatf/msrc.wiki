@@ -5,7 +5,7 @@
 - Added INA3221 current measurement support.
 - Added GPS dynamic model configuration.
 - Fixed Castle Link telemetry at 100 Hz.
-Optimized PIO UART TX.
+- Optimized PIO UART TX.
 - Updated FrSky/Lua support.
 
 [v1.9.1](https://github.com/dgatf/msrc/releases/tag/v1.9.1)
