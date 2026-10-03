@@ -140,7 +140,6 @@ Telemetry types:
   - Connect to PWM input
 
 - **Serial telemetry**
-  - Requires beta firmware  
   - Provides RPM, voltage, current, temperature  
   - Select KISS protocol
   - Connect ESC telemetry TX / pin T to MSRC RX pin
