@@ -1,5 +1,7 @@
 [Development](https://github.com/dgatf/msrc)
 
+[v1.10](https://github.com/dgatf/msrc/releases/tag/v1.10)
+
 - Improved HoTT alarms: warning timeouts, configuration persistence and menu scrolling.
 - Improved vario/VSpeed resolution and HoTT/XBUS timing.
 - Added INA3221 current measurement support.
