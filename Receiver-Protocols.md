@@ -43,6 +43,8 @@ Each protocol has specific requirements for wiring, configuration, and supported
 - Inverted serial (57600 bps)
 - Connect MSRC to the SmartPort pin
 
+Note: EdgeTX 2.11.x: sportTelemetryPush() is currently affected by an EdgeTX issue. This only affects the MSRC SmartPort Lua configuration script.
+
 ### Telemetry (OpenTX / EdgeTX)
 
 After configuring MSRC:
@@ -367,7 +369,6 @@ Supported telemetry includes:
 
 Requirements:
 
-- EdgeTX 2.11+  
 - ELRS 3.5.5+ (TX module and receiver)
 
 ---
