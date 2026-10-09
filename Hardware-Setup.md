@@ -18,7 +18,7 @@ The table below shows the default GPIO assignments.
 > Physical pin numbers vary depending on the board (RP2040 Zero, Pico, etc.).
 
 | Function / Sensor                         | GPIO |
-|------------------------------------------|------|
+|------------------------------------------|-------|
 | Power (3.3–5V)                           | 5V |
 | GND                                      | GND |
 | SmartPort, SBUS, SRXL, IBUS, SB, Jeti EX, Sanwa, HoTT, SRXL2, FPort, FBUS, GHST | 0 (1) & 1 |
