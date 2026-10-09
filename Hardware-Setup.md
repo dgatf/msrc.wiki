@@ -31,7 +31,7 @@ The table below shows the default GPIO assignments.
 | Castle receiver signal                   | 4 |
 | Castle ESC signal                        | 5 (2) |
 | GPS TX                                   | 6 (RX) |
-| GPS RX                                   | 14 (TX) |
+| GPS RX                                   | 14(TX) |
 | XBUS NPN clock stretch (3)               | 7 |
 | Sensor SDA                               | 8 (2) |
 | Sensor SCL                               | 9 (2) |
