@@ -43,6 +43,14 @@ Each protocol has specific requirements for wiring, configuration, and supported
 - Inverted serial (57600 bps)
 - Connect MSRC to the SmartPort pin
 
+### Averaging Elements
+
+The Averaging elements setting specifies the equivalent number of sensor readings used to calculate the average.
+
+A value of 1 disables averaging. Higher values (up to 16) provide smoother readings and reduce fluctuations, but result in a slower response to changes.
+
+This setting applies to FrSky SmartPort, FPort and FBUS protocols.
+
 Note: EdgeTX 2.11.x: sportTelemetryPush() is currently affected by an EdgeTX issue. This only affects the MSRC SmartPort Lua configuration script.
 
 ### Telemetry (OpenTX / EdgeTX)
